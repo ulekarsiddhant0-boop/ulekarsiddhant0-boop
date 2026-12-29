@@ -2,7 +2,7 @@
 
 <!-- Animated SVG Typing Header -->
 <a href="https://github.com/ulekarsiddhant0-boop">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Siddhant+Ulekar;Systems+Engineer+%7C+Distributed+Systems+%7C+Applied+AI;Codeforces+Expert+(1648)+%7C+CodeChef+4%E2%98%85+(1878);Building+systems+I+can+break%2C+replay%2C+and+measure." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=820&height=52&lines=Hi%2C+I'm+Siddhant+Ulekar;Systems+Engineer+%7C+Distributed+Systems+%7C+Applied+AI;Codeforces+Expert+(1648)+%7C+CodeChef+4%E2%98%85+(1878);Building+systems+I+can+break%2C+replay%2C+and+measure." alt="Typing SVG" />
 </a>
 
 <br />
